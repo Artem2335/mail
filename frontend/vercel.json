@@ -1,0 +1,10 @@
+{
+  "buildCommand": "flutter build web --release",
+  "outputDirectory": "build/web",
+  "framework": null,
+  "installCommand": "if [ ! -d \"/tmp/flutter\" ]; then git clone https://github.com/flutter/flutter.git --depth 1 --branch stable /tmp/flutter; fi && export PATH=\"/tmp/flutter/bin:$PATH\" && flutter pub get",
+  "devCommand": "flutter run -d web-server --web-port $PORT",
+  "github": {
+    "silent": true
+  }
+}

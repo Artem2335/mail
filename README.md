@@ -50,10 +50,12 @@ A beautiful, feature-rich dark-themed messenger application built with **Golang 
 ### Frontend
 - **Framework**: Flutter 3.0+
 - **Language**: Dart
+- **Platforms**: Mobile (iOS/Android) + Web
 - **State Management**: Provider
 - **HTTP Client**: http package
 - **Storage**: SharedPreferences
 - **Media**: image_picker, video_player
+- **Analytics**: Vercel Speed Insights (web only)
 
 ## 🚀 Quick Start
 
@@ -74,11 +76,23 @@ Server will start on `http://localhost:8080`
 
 ### Frontend Setup
 
+#### Mobile App
 ```bash
 cd frontend
 flutter pub get
 flutter run
 ```
+
+#### Web App
+```bash
+cd frontend
+flutter pub get
+flutter run -d chrome
+# or build for production
+flutter build web --release
+```
+
+See [VERCEL_DEPLOYMENT.md](./VERCEL_DEPLOYMENT.md) for deploying to Vercel with Speed Insights.
 
 ## 📁 Project Structure
 
@@ -170,6 +184,8 @@ flutter analyze               # Code analysis
 
 - [Backend README](./backend/README.md) - Detailed API documentation
 - [Frontend README](./frontend/README.md) - UI and build instructions
+- [Vercel Deployment](./VERCEL_DEPLOYMENT.md) - Deploy Flutter web with Speed Insights
+- [Production Deployment](./DEPLOYMENT.md) - Server deployment guide
 
 ## 🐛 Known Issues
 
